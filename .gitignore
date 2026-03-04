@@ -1,0 +1,16 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+env/
+
+# Data and Datasets (Too large for GitHub)
+Data/
+Dataset/
+Visualizations/*.pdf
+
+# IDEs
+.vscode/
+.idea/
+.gemini/
